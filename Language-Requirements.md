@@ -1,0 +1,1 @@
+The app will have to be in Kannada and English. Kannada should be the default language and English can be chosen by the user in the intro/login screen. __****Megha -- we need UX to select language.****__ Once language selection has been made for the first time, further changes can be made via settings. Or do we need to prompt user every time they launch the app?
