@@ -24,7 +24,7 @@ Attendees: Haris, Subha, Vinayak, Megha
 #### Discussions
 * Api Spec for dubdubdub server is here:
 https://github.com/klpdotorg/dubdubdub/wiki/Community-Mobile-App-API-Spec
-* Schema for the stories related tables are ![attached here].
+* Legacy Schema for the stories related tables are ![here to view](https://drive.google.com/file/d/0B7r0lQCCQw8vWkhwREIxUWpQZVJ2S2prd3ZLT09MSXc4a0V3/view?usp=sharing).
 
 #### Deliverables
 * Haris will describe Authentication flow to Ashok as discussed on the call in a separate mail. We need to have an understanding of what is viable in terms of communicating auth information to field coordinators.  Ashok, needs to help take a call.
