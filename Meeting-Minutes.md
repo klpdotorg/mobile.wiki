@@ -12,8 +12,9 @@ Data will contain the username/id / phone number.
 #### Deliverables
 * Ashok to introduce Haris to Jagadish
 * Haris to talk to Jagadish for Bluetooth stack.
-* Haris ask Jagadish about the "Lakhon mein Ek" for Pratham.
+* Haris ask Jagadish about the -Lakhon mein Ek- for Pratham.
 * Call today at 3 pm to discuss DB schema.
+
 ----
 
 ## 9 May 2016 - DB Schema and API Spec
@@ -23,7 +24,7 @@ Attendees: Haris, Subha, Vinayak, Megha
 #### Discussions
 * Api Spec for dubdubdub server is here:
 https://github.com/klpdotorg/dubdubdub/wiki/Community-Mobile-App-API-Spec
-* Schema for the stories related tables are ![attached here](http://github.com/klpdotorg/mobile/stories_schema.png.
+* Schema for the stories related tables are ![attached here].
 
 #### Deliverables
 * Haris will describe Authentication flow to Ashok as discussed on the call in a separate mail. We need to have an understanding of what is viable in terms of communicating auth information to field coordinators.  Ashok, needs to help take a call.
